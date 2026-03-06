@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sobre Mim - Yolanda</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Segoe UI',sans-serif;
+}
+
+body{
+background:linear-gradient(135deg,#ffe4f2,#f4e6ff);
+color:#444;
+min-height:100vh;
+display:flex;
+flex-direction:column;
+}
+
+.voltar{
+position:absolute;
+top:20px;
+left:20px;
+font-size:28px;
+text-decoration:none;
+color:#c2188b;
+background:white;
+width:45px;
+height:45px;
+border-radius:50%;
+display:flex;
+align-items:center;
+justify-content:center;
+box-shadow:0 3px 10px rgba(0,0,0,0.1);
+transition:0.3s;
+}
+
+.voltar:hover{
+background:#ff8ac6;
+color:white;
+}
+
+.container{
+max-width:850px;
+margin:auto;
+background:white;
+padding:40px;
+border-radius:20px;
+box-shadow:0 5px 20px rgba(0,0,0,0.1);
+text-align:center;
+}
+
+.container img{
+width:200px;
+height:200px;
+border-radius:50%;
+border:5px solid #ff8ac6;
+margin-bottom:20px;
+}
+
+h1{
+color:#c2188b;
+margin-bottom:20px;
+}
+
+p{
+line-height:1.7;
+margin-bottom:15px;
+}
+
+button{
+margin-top:20px;
+padding:12px 25px;
+border:none;
+background:#ff4fa3;
+color:white;
+font-size:15px;
+border-radius:20px;
+cursor:pointer;
+transition:0.3s;
+}
+
+button:hover{
+background:#e0358b;
+}
+
+
+#mensagem{
+margin-top:15px;
+font-weight:bold;
+color:#c2188b;
+}
+
+</style>
+</head>
+
+<body>
+
+<a href="index1.html" class="voltar">⬅</a>
+
+<div class="container">
+
+<img src="Yola imagem.jpg" width="200" height="200">
+
+<h1>Sobre Mim</h1>
+
+<p>
+Olá! Disse anteriomente o meu nome que e <b>Yolanda Abdul Assane</b> Actualmente tenho 20 anos de idade.
+Nasci no dia <b>30 de Março de 2006</b>,
+sou de nacionalidade moçambicana,<b>Nacala Porto</b>.
+</p>
+
+<p>
+Tenho uma grande motivacao para aprendrer sempre mais, uma pessoa que nao pretende se limitar, apesar de ter essas formacoes a minha meta nao e parar por ai, pretendo me envolver em mais formacoes para alavancar as minhas abilidades<b></b>.
+</p>
+
+<p>
+Sou muito curiosa naquilo que diz resppeito a tecnologia por essa razao gosto de criar
+páginas web modernas e interativas usando
+<b>HTML, CSS e JavaScript</b>.
+</p>
+
+<p>
+Minha meta é de desenvolver soluções digitais
+criativas e úteis que possam ajudar a sociedade
+e melhorar a vida das pessoas.
+</p>
+
+<button onclick="mostrarMensagem()">
+Ver minha motivação
+</button>
+
+<p id="mensagem"></p>
+
+</div>
+
+<script>
+
+function mostrarMensagem(){
+
+document.getElementById("mensagem").innerHTML =
+"Minha motivação é usar a tecnologia para ajudar pessoas e transformar ideias em soluções reais. 💗";
+
+}
+
+</script>
+
+</body>
+</html>

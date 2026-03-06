@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Objetivos - Yolanda</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Segoe UI',sans-serif;
+}
+
+body{
+background:linear-gradient(135deg,#ffe4f2,#f4e6ff);
+color:#444;
+min-height:100vh;
+display:flex;
+align-items:center;
+justify-content:center;
+}
+
+/* seta voltar */
+
+.voltar{
+position:absolute;
+top:20px;
+left:20px;
+text-decoration:none;
+font-size:28px;
+background:white;
+color:#c2188b;
+width:45px;
+height:45px;
+border-radius:50%;
+display:flex;
+align-items:center;
+justify-content:center;
+box-shadow:0 3px 10px rgba(0,0,0,0.1);
+transition:0.3s;
+}
+
+.voltar:hover{
+background:#ff8ac6;
+color:white;
+}
+
+/* container */
+
+.container{
+max-width:900px;
+background:white;
+padding:40px;
+border-radius:20px;
+box-shadow:0 5px 20px rgba(0,0,0,0.1);
+text-align:center;
+}
+
+/* titulo */
+
+h1{
+color:#c2188b;
+margin-bottom:25px;
+}
+
+/* objetivos */
+
+.objetivos{
+display:flex;
+flex-wrap:wrap;
+gap:20px;
+justify-content:center;
+}
+
+/* cards */
+
+.card{
+background:#fff;
+width:250px;
+padding:25px;
+border-radius:15px;
+box-shadow:0 4px 15px rgba(0,0,0,0.1);
+transition:0.3s;
+}
+
+.card:hover{
+transform:translateY(-5px);
+}
+
+.card h3{
+color:#ff4fa3;
+margin-bottom:10px;
+}
+
+/* botao */
+
+button{
+margin-top:25px;
+padding:12px 25px;
+border:none;
+background:#ff4fa3;
+color:white;
+border-radius:20px;
+cursor:pointer;
+font-size:15px;
+transition:0.3s;
+}
+
+button:hover{
+background:#e0358b;
+}
+
+#mensagem{
+margin-top:15px;
+color:#c2188b;
+font-weight:bold;
+}
+
+</style>
+</head>
+
+<body>
+
+<a href="index1.html" class="voltar">⬅</a>
+
+<div class="container">
+
+<h1>Meus Objetivos</h1>
+
+<div class="objetivos">
+
+<div class="card">
+<h3>Crescimento Profissional</h3>
+<p>
+Meu objetivo é continuar aprendendo mais e mais aquilo que tem nada haver com a progtamacao
+e desenvolver aplicações modernas e úteis, e tambem aquilo que nao tem haver, porque a meta e aprender.
+</p>
+</div>
+
+<div class="card">
+<h3>Impacto Social</h3>
+<p>
+Criar aplicativos que ajudem a sociedade,
+principalmente nas áreas de saúde e informação.
+</p>
+</div>
+
+<div class="card">
+<h3>Inovação Tecnológica</h3>
+<p>
+Utilizar HTML, CSS e JavaScript para criar
+plataformas digitais criativas e funcionais.
+</p>
+</div>
+
+</div>
+
+<button onclick="mostrarObjetivo()">
+Ver Motivação
+</button>
+
+<p id="mensagem"></p>
+
+</div>
+
+<script>
+
+function mostrarObjetivo(){
+
+document.getElementById("mensagem").innerHTML =
+"Meu maior objetivo é usar a tecnologia para ajudar pessoas e transformar ideias em soluções digitais.";
+
+}
+
+</script>
+
+</body>
+</html>

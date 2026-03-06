@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portfólio - Yolanda</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family: 'Segoe UI', sans-serif;
+}
+
+body{
+background:linear-gradient(135deg,#ffe4f2,#f4e6ff);
+color:#444;
+}
+
+header{
+background:#ff8ac6;
+color:white;
+padding:20px;
+text-align:center;
+box-shadow:0 3px 10px rgba(0,0,0,0.1);
+}
+
+nav a{
+color:white;
+text-decoration:none;
+margin:10px;
+font-weight:bold;
+}
+
+.perfil{
+text-align:center;
+padding:50px;
+}
+
+.perfil img{
+width:260px;
+height:260px;
+border-radius:50%;
+border:4px solid #ff8ac6;
+margin-bottom:15px;
+}
+
+.perfil h2{
+color:#c2188b;
+}
+
+.perfil button{
+margin-top:15px;
+padding:12px 25px;
+border:none;
+background:#ff4fa3;
+color:white;
+font-size:15px;
+border-radius:20px;
+cursor:pointer;
+transition:0.3s;
+}
+
+.perfil button:hover{
+background:#e0358b;
+}
+
+.sobre{
+text-align:center;
+padding:40px;
+background:white;
+margin:20px;
+border-radius:15px;
+box-shadow:#e0358b;
+}
+
+
+.projetos{
+padding:40px;
+}
+
+.projetos h2{
+text-align:center;
+color:#c2188b;
+margin-bottom:30px;
+}
+
+.cards{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+gap:25px;
+}
+
+.card{
+background:white;
+padding:25px;
+width:250px;
+border-radius:15px;
+box-shadow:0 5px 15px rgba(0,0,0,0.1);
+transition:0.3s;
+}
+
+.card:hover{
+transform:translateY(-5px);
+}
+
+.card h3{
+color:#ff4fa3;
+margin-bottom:10px;
+}
+
+
+footer{
+text-align:center;
+padding:20px;
+background:#ff8ac6;
+color:white;
+margin-top:30px;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>Portfólio de Yolanda</h1>
+<nav>
+<a href="#">Inicio</a>
+<a href="index2.html" class="voltar">Sobre</a>
+<a href="index3.html">Objectivos</a>
+</nav>
+</header>
+
+<section class="perfil">
+
+<img src="Yola imagem.jpg" width="200" height="200">
+
+<h2>Yolanda</h2>
+<p>Desenvolvedora de Apps</p>
+
+<button onclick="mostrar()">Saiba mais</button>
+
+<p id="mensagem" style="margin-top:10px;"></p>
+
+</section>
+
+<section class="sobre">
+
+<h2>Sobre Mim</h2>
+
+<p>
+Olá! Respondo pelo nome Yolanda Abdul Assane, Nascida em 30 de Marco de 2006, de Nacionalidade Mocambicana, Provincia de Nampula, Distrito de Nacala Porto.
+Com um espirito de aprendizagem forte, no entanto, sou formada em Informatica Basica, Programacao e electrecidade.
+Atraves da programacao gosto de criar paginas interativas e modernas usando HTML, CSS e JavaScript.
+Meu objetivo é desenvolver soluções digitais criativas
+e úteis.
+</p>
+
+</section>
+
+<section class="projetos">
+
+<h2>Meus Projetos</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>Vida Agora</h3>
+<p>App que tem como objetivo ajudar a sociedade reduzindo a pre-mortalidade hospitalar, ou seja, manter as pessoas com nocoes basicas de o que fazer em situacoes de extrema urgencia, assim evitando que a pessoa esteja desinformada em relacao a ocorrencia.</p>
+</div>
+
+<div class="card">
+<h3>Control Energy</h3>
+<p>Uma plataforma conjunata, que tem o objectivo deixar a comunidade ciente de como poupar a energia e que aparelhos gastam mais energias nas suas residencias ou empresa.</p>
+</div>
+
+<div class="card">
+<h3>Saude Agora</h3>
+<p>Um App onde a pessoa pode pode relatar a um profissional de saude o que ele te e pedir sugestoes, querendo saber o que -deve fazer perarante a situacao em que se encontra atravez de uma conversa por mensagem.</p>
+</div>
+
+</div>
+
+</section>
+
+<footer>
+<p>© 2026 | Portfólio feito pr mim Yolanda 💗</p>
+</footer>
+
+<script>
+
+function mostrar(){
+
+document.getElementById("mensagem").innerHTML =
+"Obrigada por visitar meu portfólio! 💗";
+
+}
+
+</script>
+
+</body>
+</html>
